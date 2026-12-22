@@ -22,59 +22,29 @@ Welcome to the my_llm_wiki wiki!
 
 [3D 지식 그래프](https://cryscham123.github.io/my_llm_wiki/) · [저장소](https://github.com/cryscham123/my_llm_wiki) · [목표](https://github.com/cryscham123/my_llm_wiki/milestones) · [업무](https://github.com/cryscham123/my_llm_wiki/issues) · [변경 제안](https://github.com/cryscham123/my_llm_wiki/pulls)
 
-### 프로젝트 지식
+### 어디부터 읽을까?
 
-#### 지식 그래프
+| 문서 | 읽고 나면 알 수 있는 것 |
+| --- | --- |
+| [팀이 같은 근거로 일하는 방법](https://github.com/cryscham123/my_llm_wiki/wiki/Team-Overview) | 처음 참여한 팀원이 지금 적용할 기준과 그 기준을 채택한 이유를 찾는 방법을 설명한다. |
+| [Wiki 게시 결과 확인 기준](https://github.com/cryscham123/my_llm_wiki/wiki/Team-Requirements) | 팀이 문서를 갱신할 때 확인할 세 가지 동작을 입력과 예상 결과로 정리한다. |
+| [지식과 근거를 어떻게 기록할까?](https://github.com/cryscham123/my_llm_wiki/wiki/Team-Domain) | 원자료 한 건에서 확인한 사실이 팀의 판단과 업무로 이어지는 과정을 설명한다. |
+| [근거가 바뀌면 어떤 업무를 다시 볼까?](https://github.com/cryscham123/my_llm_wiki/wiki/Team-Design) | 변경된 속성 하나에서 출발해 결정을 거쳐 후속 업무까지 검토 범위가 넓어지는 과정을 설명한다. |
+| [새 프로젝트 시작과 변경 영향 확인](https://github.com/cryscham123/my_llm_wiki/wiki/Team-Guide) | 초기화 전에 설치 범위를 살펴보고, 기존 팀 위키에서 구조 검사와 변경 영향 조회를 실행한다. |
 
-프로젝트의 출처와 지식을 연결하고, 개별 속성에서 관련 결정과 업무까지 추적한다.
+<details>
+<summary>결정 이력과 근거 PR</summary>
 
-[K-201](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-201.json) · 2026-12-22 · [데이터 모델 규칙](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/sources/S-201.md)
-
-#### 도메인 스키마
-
-프로젝트별로 객체의 속성과 단위, 연결할 수 있는 대상의 유형을 정한다.
-
-[K-202](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-202.json) · 2026-12-22 · [데이터 모델 규칙](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/sources/S-201.md)
-
-#### 근거 자료
-
-지식이 어떤 자료에서 나왔는지, 자료를 어디까지 신뢰할 수 있는지 기록한다.
-
-[K-203](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-203.json) · 2026-12-22 · [데이터 모델 규칙](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/sources/S-201.md)
-
-#### 영향 분석
-
-바뀐 속성에 의존하는 객체와 결정을 찾아 관련 업무와 후속 업무를 검토 후보로 표시한다.
-
-[K-204](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-204.json) · 2026-12-22 · [변경 추적 규칙](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/sources/S-202.md)
-
-#### GitHub 연동
-
-목표의 성공 기준과 근거는 Milestone에 둔다. 팀원 AI는 검토 요청과 목표를 조회하고 빠진 업무를 칸반의 AI Suggest에 초안으로 제안한다. 채택한 업무를 Issue로 전환해 목표에 연결한다. 업무가 끝나면 성공 기준을 검증해 목표 달성 여부를 판단한다.
-
-[K-205](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-205.json) · 2026-12-23 · [GitHub 연결 규칙](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/sources/S-203.md)
-
-#### 그래프 뷰어
-
-원본에서 생성한 그래프를 회전하고, 노드의 직접 연결과 변경 영향을 탐색한다.
-
-[K-206](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-206.json) · 2026-12-22 · [뷰어 동작 명세](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/sources/S-204.md)
-
-#### 프로젝트 초기화
-
-team\_init.py로 팀 위키를 설치한다. GitHub 협업 설정 시 연결된 보드가 없으면 여섯 상태의 칸반을 만들고 저장소에 연결한다. 공개 저장소의 GitHub 설정을 적용하면 Pages에 그래프를 게시하고 Wiki Home의 자동 영역에 지식과 결정 근거를 정리한다. 로컬 설치와 비공개 저장소는 자동 공개 대상에서 제외한다.
-
-[K-207](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-207.json) · 2026-12-23 · [프로젝트 초기화 동작](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/sources/S-205.md)
-
-### 채택한 결정
-
-- [PR-10/init](https://github.com/cryscham123/my_llm_wiki/pull/10) — 빈 지식 구조에서 시작하고 저장소별 브랜치에 맞게 협업 절차를 설치합니다.
-- [PR-10/publishing](https://github.com/cryscham123/my_llm_wiki/pull/10) — 그래프 공개는 별도로 선택합니다. GitHub의 실제 사이트 주소를 확인하고 기존 도메인을 유지합니다.
-- [PR-11/wiki-sync](https://github.com/cryscham123/my_llm_wiki/pull/11) — 공개 프로젝트에서 같은 지식을 두 번 작성할 필요가 없도록 검증된 원본으로 그래프와 Wiki를 함께 갱신한다.
+- [PR-13/wiki-guides](https://github.com/cryscham123/my_llm_wiki/pull/13) — 팀원 AI가 독자의 질문에 맞춰 근거가 있는 문서만 작성하고, 자동 게시할 때 목차와 문서별 참조를 갱신한다. 수기 메모는 보존한다.
 - [PR-12/objectives](https://github.com/cryscham123/my_llm_wiki/pull/12) — 목표는 Milestone에 두고 검증할 결과가 정해진 업무만 Issue로 관리한다. 업무를 마친 뒤 목표의 성공 기준을 별도로 확인한다.
 - [PR-12/suggestions](https://github.com/cryscham123/my_llm_wiki/pull/12) — AI가 제안한 업무는 AI Suggest에 초안으로 남긴다. 팀이 채택하면 같은 항목을 Issue로 전환해 Backlog로 옮긴다.
-- [PR-8/pull](https://github.com/cryscham123/my_llm_wiki/pull/8) — 검토 요청과 회신은 원래 PR에서 확인하고, 실제 판단과 업무 상태 변경은 권한을 확인한 팀원 AI가 처리합니다.
+- [PR-11/wiki-sync](https://github.com/cryscham123/my_llm_wiki/pull/11) — 공개 프로젝트에서 같은 지식을 두 번 작성할 필요가 없도록 검증된 원본으로 그래프와 Wiki를 함께 갱신한다.
+- [PR-10/init](https://github.com/cryscham123/my_llm_wiki/pull/10) — 빈 지식 구조에서 시작하고 저장소별 브랜치에 맞게 협업 절차를 설치합니다.
+- [PR-10/publishing](https://github.com/cryscham123/my_llm_wiki/pull/10) — 그래프 공개는 별도로 선택합니다. GitHub의 실제 사이트 주소를 확인하고 기존 도메인을 유지합니다.
 - [PR-9/contextual-pull](https://github.com/cryscham123/my_llm_wiki/pull/9) — 작업을 재개하거나 근거가 바뀌거나 완료를 처리하기 전에 관련 요청을 다시 확인합니다. 새로운 사실과 해결법은 재사용 가능성과 기존 기록을 확인하고 허용한 범위에서만 기록합니다.
+- [PR-8/pull](https://github.com/cryscham123/my_llm_wiki/pull/8) — 검토 요청과 회신은 원래 PR에서 확인하고, 실제 판단과 업무 상태 변경은 권한을 확인한 팀원 AI가 처리합니다.
+
+</details>
 
 _기본 브랜치의 [지식 원본](https://github.com/cryscham123/my_llm_wiki/tree/main/projects/team-wiki/knowledge)과 병합된 결정에서 갱신합니다. 직접 작성하는 내용은 자동 영역 밖에 남겨 주세요._
 <!-- team-wiki:end -->
