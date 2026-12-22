@@ -1,12 +1,29 @@
 <!-- team-wiki:start -->
 <!-- team-wiki:document -->
-[문서 목록](https://github.com/cryscham123/my_llm_wiki/wiki) · 도메인 지식
+[문서 목록](https://github.com/cryscham123/my_llm_wiki/wiki)
 
-# 지식과 근거를 어떻게 기록할까?
+# 도메인 지식 · 출처와 근거
 
-원자료 한 건에서 확인한 사실이 팀의 판단과 업무로 이어지는 과정을 설명한다.
+| 항목 | 내용 |
+| --- | --- |
+| **적용 대상** | 팀이 업무와 의사결정의 근거로 사용하는 자료와 기록 |
+| **핵심 용어** | 출처(S)는 자료의 위치와 평가, 지식(K)은 확인한 사실과 적용 조건, 결정(PR)은 선택과 이유를 담는다. |
+| **관계** | 한 출처는 여러 지식을 뒷받침할 수 있다. 지식은 결정과 업무의 근거로 연결된다. |
+| **적용 조건** | 객체 전체가 필요한지 속성 하나만 필요한지에 맞춰 인용 범위를 설정한다. |
+| **예시** | 등록표의 항목 수와 실제 처리 성공 건수에 필요한 근거 |
+| **한계** | 형식 검사를 통과해도 원자료가 주장을 뒷받침하는 범위는 별도로 확인해야 한다. |
 
-## 한 자료로 답할 수 있는 질문
+## 1. 관계
+
+원문과 출처 평가는 한 곳에 두고 그 자료를 사용한 지식마다 적용 조건과 확신의 이유를 남긴다. 업무에는 해당 결과를 판단하는 데 필요한 근거만 연결한다. 목표에 이미 적어 둔 공통 근거는 Milestone 연결로 함께 읽는다.
+
+## 2. 적용 조건
+
+지식을 객체 단위로 연결하면 해당 객체의 어느 부분이 바뀌어도 검토 범위에 들어갈 수 있다. 특정 수치만 필요하다면 그 속성까지 지정한다. 예를 들어 이 시스템에서 저장 방식을 지칭하는 키는 `K-201.storage`다.
+
+각 프로젝트의 스키마는 속성의 자료형과 단위, 관계를 맺을 수 있는 대상 유형을 정한다. 구조 검사를 통과한 뒤에는 원문이 실제로 그 수치를 뒷받침하는지 확인한다.
+
+## 3. 예시
 
 등록표에서 항목을 세었다고 가정하자. 이 자료로 등록된 개수는 확인할 수 있다. 실제로 처리에 성공한 개수까지 알려면 실행 이력도 확인해야 한다. 같은 수치라도 어떤 자료에서 얻었는지에 따라 내릴 수 있는 결론이 달라진다.
 
@@ -16,23 +33,18 @@
 | 지식 K | 확인한 사실, 적용 범위, 속성, 근거와 확신 이유 | 어떤 항목을 어떤 기준으로 세었는가? |
 | 결정 PR | 팀이 선택한 방법과 그 이유 | 무엇을 기준으로 집계하기로 했는가? |
 
-[K-201](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-201.json) · [K-203](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-203.json)
+## 항목별 근거
 
-## 수치가 달라졌을 때
+| 항목 | 관련 지식 및 상태 |
+| --- | --- |
+| 적용 대상 | [K-201](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-201.json) · [K-203](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-203.json) · [K-205](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-205.json) |
+| 핵심 용어 | [K-201](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-201.json) · [K-203](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-203.json) · [K-205](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-205.json) |
+| 관계 | [K-201](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-201.json) · [K-203](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-203.json) · [K-205](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-205.json) |
+| 적용 조건 | [K-201](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-201.json) · [K-202](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-202.json) · [K-204](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-204.json) |
+| 예시 | [K-201](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-201.json) · [K-203](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-203.json) · [K-205](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-205.json) |
+| 한계 | [K-202](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-202.json) · [K-203](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-203.json) |
 
-지식을 객체 단위로 연결하면 해당 객체의 어느 부분이 바뀌어도 검토 범위에 들어갈 수 있다. 특정 수치만 필요하다면 그 속성까지 지정한다. 예를 들어 이 시스템에서 저장 방식을 지칭하는 키는 `K-201.storage`다.
-
-각 프로젝트의 스키마는 속성의 자료형과 단위, 관계를 맺을 수 있는 대상 유형을 정한다. 구조 검사를 통과한 뒤에는 원문이 실제로 그 수치를 뒷받침하는지 확인한다.
-
-[K-201](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-201.json) · [K-202](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-202.json) · [K-204](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-204.json)
-
-## 같은 자료에서 여러 결론을 얻었다면
-
-원문과 출처 평가는 한 곳에 두고 그 자료를 사용한 지식마다 적용 조건과 확신의 이유를 남긴다. 업무에는 해당 결과를 판단하는 데 필요한 근거만 연결한다. 목표에 이미 적어 둔 공통 근거는 Milestone 연결로 함께 읽는다.
-
-[K-203](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-203.json) · [K-205](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-205.json)
-
-## 근거 자료
+### 원자료
 
 - [S-201 · 데이터 모델 규칙](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/sources/S-201.md)
 - [S-202 · 변경 추적 규칙](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/sources/S-202.md)

@@ -1,12 +1,19 @@
 <!-- team-wiki:start -->
 <!-- team-wiki:document -->
-[문서 목록](https://github.com/cryscham123/my_llm_wiki/wiki) · 설계서
+[문서 목록](https://github.com/cryscham123/my_llm_wiki/wiki)
 
-# 근거가 바뀌면 어떤 업무를 다시 볼까?
+# 변경 영향 분석 설계서
 
-변경된 속성 하나에서 출발해 결정을 거쳐 후속 업무까지 검토 범위가 넓어지는 과정을 설명한다.
+| 항목 | 내용 |
+| --- | --- |
+| **목적** | 바뀐 근거를 사용한 결정과 검토가 필요한 업무를 찾는다. |
+| **입력** | Git 기준 커밋, 현재 지식과 출처, 병합된 결정, 열린 업무와 선행 관계 |
+| **처리** | 변경된 객체나 속성에서 시작해 인용한 결정, 연결된 목표와 업무, 후속 업무를 따라간다. |
+| **출력** | 영향받는 기록과 업무별 검토 사유, 그래프의 연결 관계 |
+| **제약** | 진행 중인 업무의 영향 분석에는 열린 Issue를 사용한다. 완료된 업무에서는 전파가 멈춘다. |
+| **미결 사항** | 업무의 완료 조건과 새 기준이 실제로 충돌하는지는 담당자가 검토한다. |
 
-## 직접 영향을 받는 업무 찾기
+## 1. 처리
 
 두 업무가 같은 자료를 보더라도 사용하는 기준이 다를 수 있다. 먼저 Git 기준 커밋과 현재 기록을 대조해 바뀐 속성을 찾고, 그 속성을 인용한 지식과 채택된 결정을 따라간다.
 
@@ -21,9 +28,11 @@ flowchart LR
 
 예를 들어 공통 기준이 바뀌면 그 기준을 Milestone에만 적어 둔 업무도 검토 대상에 들어간다. 업무가 별도로 인용한 기준이 달라지면 그 업무에서부터 후속 관계를 따라간다.
 
-[K-201](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-201.json) · [K-204](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-204.json) · [K-205](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-205.json)
+## 2. 출력
 
-## 실제로 충돌하는지 판단하기
+공개 그래프는 마지막으로 게시된 지식과 출처를 보여 준다. 현재 열린 업무와 결정까지 함께 살펴볼 때는 GitHub 조회를 포함해 로컬 그래프를 만든다. [시작 가이드](Team-Guide)에 두 가지 확인 방법이 있다.
+
+## 3. 제약
 
 | 확인할 항목 | 판단할 질문 |
 | --- | --- |
@@ -33,15 +42,18 @@ flowchart LR
 
 영향 분석이 찾아낸 후보마다 새 기준으로 결과가 여전히 유효한지 검토한다. 일부 작업만 충돌하면 그 부분을 먼저 조율한다.
 
-[K-204](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-204.json) · [K-205](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-205.json)
+## 항목별 근거
 
-## 그래프에서 확인하기
+| 항목 | 관련 지식 및 상태 |
+| --- | --- |
+| 목적 | [K-204](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-204.json) · [K-205](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-205.json) |
+| 입력 | [K-201](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-201.json) · [K-204](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-204.json) · [K-205](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-205.json) |
+| 처리 | [K-201](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-201.json) · [K-204](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-204.json) · [K-205](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-205.json) |
+| 출력 | [K-204](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-204.json) · [K-205](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-205.json) · [K-206](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-206.json) |
+| 제약 | [K-204](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-204.json) · [K-205](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-205.json) |
+| 미결 사항 | [K-204](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-204.json) · [K-205](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-205.json) |
 
-공개 그래프는 마지막으로 게시된 지식과 출처를 보여 준다. 현재 열린 업무와 결정까지 함께 살펴볼 때는 GitHub 조회를 포함해 로컬 그래프를 만든다. [시작 가이드](Team-Guide)에 두 가지 확인 방법이 있다.
-
-[K-206](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-206.json) · [K-204](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/knowledge/K-204.json)
-
-## 근거 자료
+### 원자료
 
 - [S-201 · 데이터 모델 규칙](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/sources/S-201.md)
 - [S-202 · 변경 추적 규칙](https://github.com/cryscham123/my_llm_wiki/blob/main/projects/team-wiki/sources/S-202.md)

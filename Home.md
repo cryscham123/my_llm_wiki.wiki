@@ -22,15 +22,15 @@ Welcome to the my_llm_wiki wiki!
 
 [3D 지식 그래프](https://cryscham123.github.io/my_llm_wiki/) · [저장소](https://github.com/cryscham123/my_llm_wiki) · [목표](https://github.com/cryscham123/my_llm_wiki/milestones) · [업무](https://github.com/cryscham123/my_llm_wiki/issues) · [변경 제안](https://github.com/cryscham123/my_llm_wiki/pulls)
 
-### 어디부터 읽을까?
+### 문서 목록
 
-| 문서 | 읽고 나면 알 수 있는 것 |
-| --- | --- |
-| [팀이 같은 근거로 일하는 방법](https://github.com/cryscham123/my_llm_wiki/wiki/Team-Overview) | 처음 참여한 팀원이 지금 적용할 기준과 그 기준을 채택한 이유를 찾는 방법을 설명한다. |
-| [Wiki 게시 결과 확인 기준](https://github.com/cryscham123/my_llm_wiki/wiki/Team-Requirements) | 팀이 문서를 갱신할 때 확인할 세 가지 동작을 입력과 예상 결과로 정리한다. |
-| [지식과 근거를 어떻게 기록할까?](https://github.com/cryscham123/my_llm_wiki/wiki/Team-Domain) | 원자료 한 건에서 확인한 사실이 팀의 판단과 업무로 이어지는 과정을 설명한다. |
-| [근거가 바뀌면 어떤 업무를 다시 볼까?](https://github.com/cryscham123/my_llm_wiki/wiki/Team-Design) | 변경된 속성 하나에서 출발해 결정을 거쳐 후속 업무까지 검토 범위가 넓어지는 과정을 설명한다. |
-| [새 프로젝트 시작과 변경 영향 확인](https://github.com/cryscham123/my_llm_wiki/wiki/Team-Guide) | 초기화 전에 설치 범위를 살펴보고, 기존 팀 위키에서 구조 검사와 변경 영향 조회를 실행한다. |
+| 순서 | 문서 | 주요 내용 |
+| ---: | --- | --- |
+| 01 | [프로젝트 개요](https://github.com/cryscham123/my_llm_wiki/wiki/Team-Overview) | 협업 목표, 공유 범위와 검증 기준 |
+| 02 | [Wiki 게시 요구사항 정의서](https://github.com/cryscham123/my_llm_wiki/wiki/Team-Requirements) | 자동 게시 범위와 기존 문서 보존 조건 |
+| 03 | [도메인 지식 · 출처와 근거](https://github.com/cryscham123/my_llm_wiki/wiki/Team-Domain) | 출처·지식·결정의 역할과 인용 단위 |
+| 04 | [변경 영향 분석 설계서](https://github.com/cryscham123/my_llm_wiki/wiki/Team-Design) | 변경된 지식의 영향 경로와 업무 검토 범위 |
+| 05 | [프로젝트 초기화 및 사용 가이드](https://github.com/cryscham123/my_llm_wiki/wiki/Team-Guide) | 설치 미리보기, 지식 검사와 업무 조회 명령 |
 
 <details>
 <summary>결정 이력과 근거 PR</summary>
